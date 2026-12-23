@@ -1,0 +1,24 @@
+{
+  "version": "2.0",
+  "logging": {
+    "logLevel": {
+      "default": "Warning",
+      "Function": "Information"
+    },
+    "applicationInsights": {
+      "samplingSettings": {
+        "isEnabled": true,
+        "maxTelemetryItemsPerSecond": 20,
+        "excludedTypes": "Request;Exception;"
+      },
+      "enableLiveMetrics": true
+    }
+  },
+  "extensions": {
+    "serviceBus": {
+      "autoCompleteMessages": false,
+      "maxConcurrentCalls": 1,
+      "maxAutoLockRenewalDuration": "00:10:00"
+    }
+  }
+}

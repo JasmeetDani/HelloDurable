@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="function/SyncOperationOrchestrator/HelloDurable.csproj" />
+  <Project Path="function/SyncOperationOrchestratorTests/SyncOperationOrchestratorTests.csproj" />
+</Solution>
